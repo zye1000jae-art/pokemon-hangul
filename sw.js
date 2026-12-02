@@ -35,7 +35,7 @@ const MEDIA = [
   "./audio/mode-trace.mp3?v=1",
   /* v14: 첫 화면 영상 포스터 (mp4는 용량이 커서 미리 받지 않고 재생할 때 받는다) */
   "./media/vowel-song-poster.jpg",
-  /* v14: 첫 화면 하츄핑 얼굴 */
+  /* v14: 첫 화면 피카츄 얼굴 */
   "./images/pokemon/25.webp",
   "./images/modes/blank.webp",
   "./images/modes/maze.webp",
@@ -413,7 +413,7 @@ const MEDIA = [
   "./audio/word-geomjeong.mp3?v=25",
   "./audio/word-donggurami.mp3?v=25",
   "./audio/word-semo.mp3?v=25",
-  "./audio/word-nemo.mp3?v=25"
+  "./audio/word-nemo.mp3?v=25",
   "./images/pokemon/25.webp",
   "./images/pokemon/133.webp",
   "./images/pokemon/4.webp",
